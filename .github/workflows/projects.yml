@@ -46,6 +46,6 @@ jobs:
       - name: 06 factor selection
         working-directory: projects/06_factor_strategy_research/code
         run: python factor_selection.py
-      - name: 15 portfolio engine
-        working-directory: projects/15_quant_subscription_platform/code
+      - name: 14 portfolio engine
+        working-directory: projects/14_quant_subscription_platform/code
         run: python test_portfolio_engine.py

@@ -7,8 +7,11 @@
 !/data_pipeline.py
 !/model.py
 !/portfolio.py
+!/sleeves.py
+!/run_sleeve_demo.py
 !/tests/
 !/tests/test_pipeline.py
+!/tests/test_sleeves.py
 !/data/
 !/data/make_sample.py
 !/data/calendar.csv
