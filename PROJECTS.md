@@ -18,6 +18,7 @@
 |---|---|---|---|
 | 05 | [JKP Portfolio-ML](projects/05_jkp_portfolio_ml/README.md) | ✓ | Jensen·Kelly·Malamud·Pedersen의 Portfolio-ML을 국내 주식에 적용, 비용 반영 학습과 구현 가능한 효율적 프런티어 |
 | 07 | [Quant Model Replication](projects/07_quant_model_replication/README.md) | ✓ | 공개 퀀트 모델의 팩터 비중 대입과 자체 예측을 분리해 종목 일치율 검산 |
+| 15 | [Lead-Lag Replication](projects/15_lead_lag_replication/README.md) | ✓ | Cartea·Cucuringu·Jin의 선도·추종 포트폴리오를 국내 주식에 재현, 비용 뒤 기각. 체결가와 호가 중간값으로 5분 반전의 bid-ask bounce 확인 |
 
 ## Market Data Engineering
 

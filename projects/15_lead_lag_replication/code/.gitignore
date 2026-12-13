@@ -1,0 +1,18 @@
+# 검토한 소스, 테스트, 합성 입력만 공개한다.
+*
+!/.gitignore
+!/requirements.txt
+!/scores.py
+!/signals.py
+!/backtest.py
+!/evaluate.py
+!/bounce.py
+!/make_sample.py
+!/run_demo.py
+!/tests/
+!/tests/test_scores.py
+!/tests/test_no_lookahead.py
+!/tests/test_demo.py
+!/data/
+!/data/daily_returns.csv
+!/data/intraday_quotes.csv

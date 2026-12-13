@@ -2,7 +2,7 @@
 
 퀀트 전략 연구, 포트폴리오 최적화, 시장 데이터 운영 프로젝트를 모은 포트폴리오입니다. 모든 프로젝트는 [`projects/`](PROJECTS.md) 아래에 번호순으로 있습니다.
 
-- **실행 가능한 프로젝트(01~05, 07, 08):** `code/` 폴더에 코드, 합성 입력, 테스트가 있습니다. 06과 14에도 합성 입력으로 도는 공개 스크립트가 있습니다. 원 연구의 핵심 절차(신호 → 주문 → 장부, 검정 → 기각, 데이터 등록 → 복구)를 합성 데이터로 옮겼고, GitHub Actions가 push마다 실행합니다.
+- **실행 가능한 프로젝트(01~05, 07, 08, 15):** `code/` 폴더에 코드, 합성 입력, 테스트가 있습니다. 06과 14에도 합성 입력으로 도는 공개 스크립트가 있습니다. 원 연구의 핵심 절차(신호 → 주문 → 장부, 검정 → 기각, 데이터 등록 → 복구)를 합성 데이터로 옮겼고, GitHub Actions가 push마다 실행합니다.
 - **연구 전시본(01, 06, 09~14):** 문제의식, 방법론, 결과 해석, 정제 노트북, 합성 input/output 샘플을 담았습니다.
 
 [![projects](https://github.com/1Useok/quant-research-portfolio/actions/workflows/projects.yml/badge.svg)](https://github.com/1Useok/quant-research-portfolio/actions/workflows/projects.yml)
@@ -25,6 +25,7 @@
 | 12 | [Idiosyncratic Volatility In Korea](projects/12_ivol_korea_market/README.md) | 한국 주식시장의 idiosyncratic volatility 이상현상 | |
 | 13 | [CRASHP](projects/13_crashp_tail_risk/README.md) | 급락/급등 확률과 꼬리위험 | |
 | 14 | [Quant Subscription Platform](projects/14_quant_subscription_platform/README.md) | 전략 성과와 환급 구조를 보여주는 구독형 웹앱 | numpy, pandas (계산 엔진) |
+| 15 | [Lead-Lag Replication](projects/15_lead_lag_replication/README.md) | 종목 간 선도·추종 포트폴리오(Cartea 외 2026)가 한국에서 거래세와 스프레드를 넘는가. 5분 수익률 반전은 실제 움직임인가 bid-ask bounce인가 | numpy, scipy, statsmodels |
 
 분야별 분류는 [PROJECTS.md](PROJECTS.md)에 있습니다.
 

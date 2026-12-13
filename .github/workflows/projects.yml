@@ -18,6 +18,7 @@ jobs:
           - 05_jkp_portfolio_ml
           - 07_quant_model_replication
           - 08_market_data_registry
+          - 15_lead_lag_replication
     defaults:
       run:
         working-directory: projects/${{ matrix.project }}/code
